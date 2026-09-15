@@ -1,1 +1,1 @@
-# coryn-issues
+# Coryn issues
