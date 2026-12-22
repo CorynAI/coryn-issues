@@ -1,0 +1,77 @@
+name: Report an issue or send feedback
+description: Bugs, feature requests, documentation problems and questions
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **This issue is public. Never include recordings, screenshots or personal data.**
+        > Remove passwords, API keys, access tokens and customer names from text and logs.
+        >
+        > **Found sensitive content in a recording, or a security problem?** Do not open an issue. Report it privately to **support@retrec.io**.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before you submit
+      options:
+        - label: This issue contains no recordings, screenshots, personal data or secrets.
+          required: true
+        - label: This issue does not report exposed sensitive content or a security vulnerability.
+          required: true
+        - label: I searched the existing issues and did not find the same report.
+          required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Bug
+        - Feature request
+        - Documentation
+        - Question
+        - Other feedback
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: SDK
+      options:
+        - Android
+        - iOS
+        - Flutter
+        - React Native
+        - Not specific to one SDK
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: For a bug, say what you expected and what happened instead. For a feature request, describe the problem you want to solve.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (bugs only)
+      description: Use made-up data. A link to a minimal sample project helps most.
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions (bugs only)
+      value: |
+        - SDK version:
+        - OS version:
+        - Device or emulator:
+        - UI framework and version (for example Compose, SwiftUI, Flutter or React Native):
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs (bugs only)
+      description: Remove personal data and secrets first.
+      render: text

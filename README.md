@@ -46,7 +46,7 @@ Providing the underlying use case is especially helpful, as there may be multipl
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, report security concerns through: **support@coryn.ai**
+Instead, report security concerns through: **support@retrec.io**
 
 This helps ensure potentially sensitive details are handled appropriately.
 
